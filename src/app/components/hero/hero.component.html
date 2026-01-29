@@ -1,0 +1,63 @@
+<section class="min-h-screen bg-gradient-to-br from-neutral-50 via-white to-primary-50 pt-20 flex items-center">
+  <div class="container-max w-full">
+    <div class="grid md:grid-cols-2 gap-12 items-center" [class.animate-fade-in]="isVisible">
+      <!-- Content -->
+      <div class="space-y-6 animate-fade-in">
+        <div class="inline-block">
+          <span class="px-4 py-2 bg-primary-100 text-primary-700 rounded-full text-sm font-semibold">
+            Trusted by 500+ Companies
+          </span>
+        </div>
+
+        <h1 class="text-5xl md:text-6xl font-bold text-neutral-900 leading-tight">
+          Where Deep Tech Meets <span class="gradient-text">Expertise</span>
+        </h1>
+
+        <p class="text-xl text-neutral-600 leading-relaxed max-w-lg">
+          We are a collective of passionate tech enthusiasts dedicated to transforming businesses through intelligent managed IT solutions, cloud strategy, and digital transformation.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-4 pt-4">
+          <button class="btn-primary">Start Your Journey</button>
+          <button class="btn-secondary">Learn More</button>
+        </div>
+      </div>
+
+      <!-- Visual Element -->
+      <div class="hidden md:flex justify-center items-center animate-scale-in" style="animation-delay: 0.2s;">
+        <div class="relative">
+          <!-- Glowing Background -->
+          <div class="absolute inset-0 bg-gradient-to-r from-primary-400 to-primary-600 rounded-3xl blur-3xl opacity-20"></div>
+
+          <!-- Main Card -->
+          <div class="relative bg-white rounded-3xl shadow-2xl p-8 backdrop-blur-sm border border-primary-100">
+            <div class="space-y-4">
+              <div class="h-64 bg-gradient-to-br from-primary-100 to-primary-200 rounded-2xl"></div>
+              <div class="space-y-2">
+                <div class="h-4 bg-primary-600 rounded-full w-32"></div>
+                <div class="h-3 bg-neutral-200 rounded-full w-48"></div>
+                <div class="h-3 bg-neutral-200 rounded-full w-40"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="grid grid-cols-3 gap-6 mt-20 pt-20 border-t border-neutral-200">
+      <div class="text-center animate-fade-in" style="animation-delay: 0.3s;">
+        <div class="text-4xl font-bold text-primary-600 mb-2">500+</div>
+        <p class="text-neutral-600 font-medium">Companies Served</p>
+      </div>
+      <div class="text-center animate-fade-in" style="animation-delay: 0.4s;">
+        <div class="text-4xl font-bold text-primary-600 mb-2">99.9%</div>
+        <p class="text-neutral-600 font-medium">Uptime Guarantee</p>
+      </div>
+      <div class="text-center animate-fade-in" style="animation-delay: 0.5s;">
+        <div class="text-4xl font-bold text-primary-600 mb-2">24/7</div>
+        <p class="text-neutral-600 font-medium">Support Available</p>
+      </div>
+    </div>
+  </div>
+</section>

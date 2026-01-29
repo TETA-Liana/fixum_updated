@@ -1,0 +1,40 @@
+<header class="fixed w-full top-0 z-50 transition-all duration-300" [class.bg-white]="isScrolled" [class.shadow-md]="isScrolled">
+  <nav class="container-max flex items-center justify-between py-4 md:py-6">
+    <!-- Logo -->
+    <div class="flex items-center gap-2">
+      <div class="w-10 h-10 bg-primary-600 rounded-lg flex items-center justify-center">
+        <span class="text-white font-bold text-lg">F</span>
+      </div>
+      <span class="text-xl font-bold text-neutral-900">Fixum</span>
+    </div>
+
+    <!-- Desktop Navigation -->
+    <div class="hidden md:flex items-center gap-8">
+      <a href="#services" class="text-neutral-700 hover:text-primary-600 font-medium transition-colors">Services</a>
+      <a href="#about" class="text-neutral-700 hover:text-primary-600 font-medium transition-colors">About</a>
+      <a href="#contact" class="text-neutral-700 hover:text-primary-600 font-medium transition-colors">Contact</a>
+    </div>
+
+    <!-- CTA Button -->
+    <div class="hidden md:block">
+      <button class="btn-primary text-sm">Get Started</button>
+    </div>
+
+    <!-- Mobile Menu Button -->
+    <button class="md:hidden text-neutral-900" (click)="toggleMenu()">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+      </svg>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="md:hidden bg-white shadow-lg" *ngIf="isMenuOpen">
+    <div class="container-max py-4 flex flex-col gap-4">
+      <a href="#services" class="text-neutral-700 font-medium hover:text-primary-600" (click)="closeMenu()">Services</a>
+      <a href="#about" class="text-neutral-700 font-medium hover:text-primary-600" (click)="closeMenu()">About</a>
+      <a href="#contact" class="text-neutral-700 font-medium hover:text-primary-600" (click)="closeMenu()">Contact</a>
+      <button class="btn-primary text-sm w-full">Get Started</button>
+    </div>
+  </div>
+</header>

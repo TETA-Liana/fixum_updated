@@ -1,0 +1,90 @@
+<footer class="bg-neutral-900 text-white pt-16 pb-8">
+  <div class="container-max mb-12">
+    <div class="grid md:grid-cols-4 gap-12 mb-12">
+      <!-- Brand -->
+      <div class="space-y-4">
+        <div class="flex items-center gap-2 mb-4">
+          <div class="w-8 h-8 bg-primary-500 rounded-lg flex items-center justify-center">
+            <span class="text-white font-bold">F</span>
+          </div>
+          <span class="text-xl font-bold">Fixum</span>
+        </div>
+        <p class="text-neutral-400">
+          Transforming businesses through intelligent IT solutions and digital transformation.
+        </p>
+        <!-- Social Links -->
+        <div class="flex gap-4 pt-4">
+          <a href="#" class="text-neutral-400 hover:text-primary-500 transition-colors">
+            <span class="text-2xl">𝕏</span>
+          </a>
+          <a href="#" class="text-neutral-400 hover:text-primary-500 transition-colors">
+            <span class="text-2xl">in</span>
+          </a>
+          <a href="#" class="text-neutral-400 hover:text-primary-500 transition-colors">
+            <span class="text-2xl">f</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Product Links -->
+      <div class="space-y-4">
+        <h4 class="font-bold text-white">Product</h4>
+        <ul class="space-y-3">
+          <li *ngFor="let link of links.product">
+            <a
+              [href]="link.href"
+              class="text-neutral-400 hover:text-primary-500 transition-colors"
+            >
+              {{ link.label }}
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Company Links -->
+      <div class="space-y-4">
+        <h4 class="font-bold text-white">Company</h4>
+        <ul class="space-y-3">
+          <li *ngFor="let link of links.company">
+            <a
+              [href]="link.href"
+              class="text-neutral-400 hover:text-primary-500 transition-colors"
+            >
+              {{ link.label }}
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Legal Links -->
+      <div class="space-y-4">
+        <h4 class="font-bold text-white">Legal</h4>
+        <ul class="space-y-3">
+          <li *ngFor="let link of links.legal">
+            <a
+              [href]="link.href"
+              class="text-neutral-400 hover:text-primary-500 transition-colors"
+            >
+              {{ link.label }}
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Divider -->
+    <div class="border-t border-neutral-800"></div>
+
+    <!-- Bottom -->
+    <div class="pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+      <p class="text-neutral-400 text-sm">
+        © {{ currentYear }} Fixum Solutions. All rights reserved.
+      </p>
+      <div class="flex gap-6 text-sm text-neutral-400">
+        <a href="#" class="hover:text-primary-500 transition-colors">Privacy</a>
+        <a href="#" class="hover:text-primary-500 transition-colors">Terms</a>
+        <a href="#" class="hover:text-primary-500 transition-colors">Cookies</a>
+      </div>
+    </div>
+  </div>
+</footer>
