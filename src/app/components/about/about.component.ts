@@ -23,21 +23,21 @@ export class AboutComponent {
       name: 'Sarah Chen',
       role: 'Chief Technology Officer',
       bio: 'Former Senior Engineer with 15+ years in enterprise IT',
-      avatar: '👩‍💼'
+      avatar: 'SC'
     },
     {
       id: 2,
       name: 'Michael Rodriguez',
       role: 'Head of Cloud Services',
       bio: 'Cloud architecture specialist and AWS certified',
-      avatar: '👨‍💻'
+      avatar: 'MR'
     },
     {
       id: 3,
       name: 'Emily Johnson',
       role: 'Security Lead',
       bio: 'Cybersecurity expert with 12+ years experience',
-      avatar: '👩‍🔬'
+      avatar: 'EJ'
     }
   ];
 }
