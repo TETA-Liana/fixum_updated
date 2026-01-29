@@ -12,6 +12,7 @@
     <div class="hidden md:flex items-center gap-8 ml-auto">
       <a href="#home" class="text-neutral-700 hover:text-primary-600 font-medium transition-colors">Home</a>
       <a href="#services" class="text-neutral-700 hover:text-primary-600 font-medium transition-colors">Services</a>
+      <a href="#projects" class="text-neutral-700 hover:text-primary-600 font-medium transition-colors">Projects</a>
       <a href="#about" class="text-neutral-700 hover:text-primary-600 font-medium transition-colors">About</a>
       <a href="#contact" class="text-neutral-700 hover:text-primary-600 font-medium transition-colors">Contact</a>
       <button class="btn-primary text-sm">Get Started</button>
@@ -28,7 +29,9 @@
   <!-- Mobile Menu -->
   <div class="md:hidden bg-white shadow-lg" *ngIf="isMenuOpen">
     <div class="container-max py-4 flex flex-col gap-4">
+      <a href="#home" class="text-neutral-700 font-medium hover:text-primary-600" (click)="closeMenu()">Home</a>
       <a href="#services" class="text-neutral-700 font-medium hover:text-primary-600" (click)="closeMenu()">Services</a>
+      <a href="#projects" class="text-neutral-700 font-medium hover:text-primary-600" (click)="closeMenu()">Projects</a>
       <a href="#about" class="text-neutral-700 font-medium hover:text-primary-600" (click)="closeMenu()">About</a>
       <a href="#contact" class="text-neutral-700 font-medium hover:text-primary-600" (click)="closeMenu()">Contact</a>
       <button class="btn-primary text-sm w-full">Get Started</button>

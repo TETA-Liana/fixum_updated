@@ -1,0 +1,92 @@
+<section id="projects" class="section-padding bg-neutral-950 text-white">
+  <div class="container-max">
+    <!-- Header -->
+    <div class="mb-12 space-y-4 max-w-2xl">
+      <h2 class="text-4xl md:text-5xl font-bold">
+        Selected <span class="gradient-text">Projects</span>
+      </h2>
+      <p class="text-neutral-400 text-lg">
+        A snapshot of the type of work we deliver. Replace these placeholders with your actual case studies when you are ready.
+      </p>
+    </div>
+
+    <!-- Projects Grid -->
+    <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+      <article
+        *ngFor="let project of projects; let i = index"
+        class="group rounded-2xl bg-neutral-900 border border-neutral-800 hover:border-primary-400 hover:bg-neutral-900/90 transition-colors overflow-hidden flex flex-col"
+        [style.animation-delay]="(i * 100) + 'ms'"
+        style="animation: fadeIn 0.7s ease-out forwards; opacity: 0;"
+      >
+        <!-- SVG Placeholder -->
+        <div class="bg-gradient-to-br from-primary-500/20 via-primary-400/10 to-neutral-900 px-6 pt-6 pb-4">
+          <svg
+            class="w-12 h-12 text-primary-300"
+            viewBox="0 0 48 48"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <rect x="6" y="10" width="16" height="24" rx="3" class="fill-primary-400/60" />
+            <rect x="18" y="14" width="16" height="20" rx="3" class="fill-primary-300/60" />
+            <path
+              d="M10 30L16 24L20 28L24 22L30 28L34 24L38 28"
+              class="stroke-primary-100"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </div>
+
+        <!-- Content -->
+        <div class="p-6 flex-1 flex flex-col gap-4">
+          <header class="space-y-2">
+            <h3 class="text-xl font-semibold tracking-tight">
+              {{ project.title }}
+            </h3>
+            <p class="text-sm text-neutral-400 leading-relaxed">
+              {{ project.description }}
+            </p>
+          </header>
+
+          <div class="mt-2 flex flex-wrap gap-2">
+            <span
+              *ngFor="let tag of project.stack"
+              class="inline-flex items-center rounded-full bg-neutral-800 px-3 py-1 text-xs font-medium text-neutral-200 border border-neutral-700"
+            >
+              {{ tag }}
+            </span>
+          </div>
+
+          <footer class="mt-auto pt-4 flex items-center justify-between text-sm text-neutral-400">
+            <span>Placeholder case study</span>
+            <span class="inline-flex items-center gap-1 text-primary-300 group-hover:text-primary-200">
+              View details
+              <svg
+                class="w-4 h-4"
+                viewBox="0 0 20 20"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M7 5H15V13"
+                  class="stroke-current"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M5 15L15 5"
+                  class="stroke-current"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </span>
+          </footer>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
