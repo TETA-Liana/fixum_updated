@@ -1,4 +1,4 @@
-<section class="min-h-screen bg-gradient-to-br from-neutral-50 via-white to-primary-50 pt-20 flex items-center">
+<section id="home" class="min-h-screen bg-gradient-to-br from-neutral-50 via-white to-primary-50 pt-20 flex items-center">
   <div class="container-max w-full">
     <div class="grid md:grid-cols-2 gap-12 items-center" [class.animate-fade-in]="isVisible">
       <!-- Content -->
@@ -45,18 +45,20 @@
     </div>
 
     <!-- Stats -->
-    <div class="grid grid-cols-3 gap-6 mt-20 pt-20 border-t border-neutral-200">
-      <div class="text-center animate-fade-in" style="animation-delay: 0.3s;">
-        <div class="text-4xl font-bold text-primary-600 mb-2">500+</div>
-        <p class="text-neutral-600 font-medium">Companies Served</p>
-      </div>
-      <div class="text-center animate-fade-in" style="animation-delay: 0.4s;">
-        <div class="text-4xl font-bold text-primary-600 mb-2">99.9%</div>
-        <p class="text-neutral-600 font-medium">Uptime Guarantee</p>
-      </div>
-      <div class="text-center animate-fade-in" style="animation-delay: 0.5s;">
-        <div class="text-4xl font-bold text-primary-600 mb-2">24/7</div>
-        <p class="text-neutral-600 font-medium">Support Available</p>
+    <div class="mt-20 pt-10">
+      <div class="grid grid-cols-3 gap-6 bg-neutral-900 text-white rounded-2xl px-6 md:px-10 py-8">
+        <div class="text-center animate-fade-in" style="animation-delay: 0.3s;">
+          <div class="text-4xl font-bold text-primary-300 mb-2">500+</div>
+          <p class="text-neutral-300 font-medium">Companies Served</p>
+        </div>
+        <div class="text-center animate-fade-in" style="animation-delay: 0.4s;">
+          <div class="text-4xl font-bold text-primary-300 mb-2">99.9%</div>
+          <p class="text-neutral-300 font-medium">Uptime Guarantee</p>
+        </div>
+        <div class="text-center animate-fade-in" style="animation-delay: 0.5s;">
+          <div class="text-4xl font-bold text-primary-300 mb-2">24/7</div>
+          <p class="text-neutral-300 font-medium">Support Available</p>
+        </div>
       </div>
     </div>
   </div>
