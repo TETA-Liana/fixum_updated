@@ -6,7 +6,7 @@ interface TeamMember {
   name: string;
   role: string;
   bio: string;
-  avatar: string;
+  avatarUrl: string;
 }
 
 @Component({
@@ -23,21 +23,35 @@ export class AboutComponent {
       name: 'Sarah Chen',
       role: 'Chief Technology Officer',
       bio: 'Former Senior Engineer with 15+ years in enterprise IT',
-      avatar: 'SC'
+      avatarUrl: 'assets/team/member-1.jpg'
     },
     {
       id: 2,
       name: 'Michael Rodriguez',
       role: 'Head of Cloud Services',
       bio: 'Cloud architecture specialist and AWS certified',
-      avatar: 'MR'
+      avatarUrl: 'assets/team/member-2.jpg'
     },
     {
       id: 3,
       name: 'Emily Johnson',
       role: 'Security Lead',
       bio: 'Cybersecurity expert with 12+ years experience',
-      avatar: 'EJ'
+      avatarUrl: 'assets/team/member-3.jpg'
+    },
+    {
+      id: 4,
+      name: 'James Patel',
+      role: 'Infrastructure Architect',
+      bio: 'Specialist in large-scale network and data center design.',
+      avatarUrl: 'assets/team/member-4.jpg'
+    },
+    {
+      id: 5,
+      name: 'Laura Müller',
+      role: 'Client Success Director',
+      bio: 'Leads strategic engagements and long-term client partnerships.',
+      avatarUrl: 'assets/team/member-5.jpg'
     }
   ];
 }
